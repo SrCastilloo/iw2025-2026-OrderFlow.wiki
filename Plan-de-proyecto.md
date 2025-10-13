@@ -1,13 +1,16 @@
 # Especificación del plan de proyecto:
 
 
-### Integrantes del proyecto: Daniel Castillo Cortijo, Cristian Berrocal Carrera, Fernando García González.
+### Integrantes del proyecto: 
+1.Daniel Castillo Cortijo,
+2.Cristian Berrocal Carrera
+3.Fernando García González.
 
 ### Roles de los integrantes:
-Cliente: Iván Ruiz Rube
-Desarrolladores: (Equipo Scrum) Daniel Castillo Cortijo, Cristian Berrocal Carrera, Fernando García González.
-Scrum Master: Daniel Castillo Cortijo
-Product Owner: Cristian Berrocal Carrera, Fernando García González, Daniel Castillo Cortijo.
+1.Cliente: Iván Ruiz Rube
+2.Desarrolladores: (Equipo Scrum) Daniel Castillo Cortijo, Cristian Berrocal Carrera, Fernando García González.
+3.Scrum Master: Daniel Castillo Cortijo
+4.Product Owner: Cristian Berrocal Carrera, Fernando García González, Daniel Castillo Cortijo.
 
 
 ### Sistema de control de versiones, seguimiento del proyecto: Github
