@@ -57,6 +57,17 @@ Una tarea se considera **finalizada** únicamente cuando se cumplan **todas** la
 
 ---
 
+## 📆 **Hitos del Proyecto**
+
+| **Hito** | **Descripción** | **Fecha** |
+|-----------|------------------|------------|
+| **Hito 0** | Entrega del Plan de Proyecto | 16 de octubre |
+| **Hito 1** | Obtención de  los requisitos funcionales y no funcionales fundamentales | Por definir |
+| **Hito N** | *A definir por el equipo* | *A definir por el equipo* |
+| **Hito Final** | Entrega del proyecto y defensa obligatoria | 8 de enero |
+
+
+
 ## 📅 **Resumen del Flujo de Trabajo Scrum**
 
 1. **Planificación del Sprint:** Definición de las tareas a desarrollar.  
