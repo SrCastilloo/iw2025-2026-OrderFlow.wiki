@@ -1,47 +1,72 @@
-# Especificación del plan de proyecto:
+# 🧾 Plan de Proyecto — Sistema de Comida Rápida
 
+---
 
-### Integrantes del proyecto: 
-1.Daniel Castillo Cortijo,
-2.Cristian Berrocal Carrera
-3.Fernando García González.
+## 👥 **Integrantes del Proyecto**
 
-### Metodología de desarrollo: Metodología Scrum.
+| Rol / Cargo | Nombre |
+|--------------|---------|
+| **Desarrollador / Scrum Master** | Daniel Castillo Cortijo |
+| **Desarrollador / Product Owner / Diseñador UI** | Cristian Berrocal Carrera |
+| **Desarrollador / Product Owner / Diseñador UI** | Fernando García González |
+| **Cliente** | Iván Ruiz Rube |
 
+> Todos los integrantes del equipo participan además en el proceso de **testing** y validación de funcionalidades.
 
-### Roles de los integrantes:
-1.Cliente: Iván Ruiz Rube
-2.Desarrolladores: (Equipo Scrum) Daniel Castillo Cortijo, Cristian Berrocal Carrera, Fernando García González.
-3.Scrum Master: Daniel Castillo Cortijo
-4.Product Owner: Cristian Berrocal Carrera, Fernando García González, Daniel Castillo Cortijo.
-5.Diseñador de interfaz de usuario:  Cristian Berrocal Carrera, Fernando García González
-6.Tester: Todos los integrantes del proyecto testearán las funcionalidades implementadas.
+---
 
+## ⚙️ **Metodología de Desarrollo**
 
+**Metodología empleada:** `Scrum`  
 
-### Sistema de control de versiones, seguimiento del proyecto: Github
+El proyecto se gestiona de manera ágil, organizando el trabajo en **sprints**.  
+Cada iteración busca entregar funcionalidades completas, probadas y validadas, manteniendo una comunicación fluida entre los integrantes del equipo y el cliente.
 
-### Comunicación entre los miembros: A través de los issues de Git y Grupo de Whattsapp.
+---
 
-### IDE de programación: Visual Studio Code
+## 🗂️ **Gestión y Control del Proyecto**
 
-### Tiempo de reuniones: Tiempo en clase tanto de teoría como en prácticas. 1 vez por semana.
+| Elemento | Herramienta / Plataforma |
+|-----------|---------------------------|
+| **Control de versiones** | [GitHub](https://github.com) |
+| **Seguimiento del proyecto** | Issues y commits en GitHub |
+| **Comunicación interna** | Grupo de WhatsApp y comentarios en Issues |
+| **Entorno de desarrollo (IDE)** | Visual Studio Code |
+| **Herramientas de modelado** | [Creately](https://app.creately.com) |
+| **Tiempo de reuniones** | 1 sesión semanal durante las horas de clase (teoría y prácticas) |
 
-### Herramienta de modelado:
-Casos de uso: Creately (https://app.creately.com)
-Modelo conceptual: Creately (https://app.creately.com)
+---
 
+## 🎨 **Herramientas de Modelado**
 
+- **Casos de uso:** Creately  
+- **Modelo conceptual:** Creately  
 
+> Se utiliza *Creately* como herramienta colaborativa para la creación y mantenimiento de los diagramas UML y conceptuales del sistema.
 
-### Consideración de estado finalizado de un issue: Consideramos finalizada una tarea cuando se cumplan las siguientes condiciones:
-1. Tarea desarrollada en el lenguaje Java
-2. Tarea probada por el programador y los demás integrantes del equipo
-3. Tarea subida a GitHub con un comentario donde se indica la nueva funcionalidad implementada
-4. Funcionalidad integrada en el cómputo global de la aplicación del resto de integrantes dónde se compruebe que funciona en todos los dispositivos.
+---
 
+## ✅ **Criterios de Finalización de un Issue**
 
+Una tarea se considera **finalizada** únicamente cuando se cumplan **todas** las siguientes condiciones:
 
+1. La funcionalidad ha sido **desarrollada en el lenguaje Java**.  
+2. La tarea ha sido **probada exhaustivamente** por el programador responsable y los demás integrantes del equipo.  
+3. El código ha sido **subido a GitHub**, acompañado de un **comentario descriptivo** que indique claramente la nueva funcionalidad implementada.  
+4. La funcionalidad está **integrada en la aplicación global**, y se ha comprobado su correcto funcionamiento en todos los dispositivos del equipo.
 
+---
 
+## 📅 **Resumen del Flujo de Trabajo Scrum**
 
+1. **Planificación del Sprint:** Definición de las tareas a desarrollar.  
+2. **Desarrollo:** Implementación y testing individual.  
+3. **Integración:** Subida del código y validación en conjunto.  
+4. **Revisión del Sprint:** Verificación de funcionalidades terminadas.  
+5. **Retrospectiva:** Evaluación de mejoras en la comunicación y el flujo de trabajo.
+
+---
+
+## 🍔 **Objetivo del Proyecto**
+
+Desarrollar una aplicación integral para la **gestión de pedidos en un sistema de comida rápida**, optimizando la interacción entre clientes, empleados y administradores mediante una interfaz intuitiva, segura y de fácil mantenimiento.
