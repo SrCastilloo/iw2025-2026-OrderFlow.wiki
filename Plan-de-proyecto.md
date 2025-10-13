@@ -88,15 +88,15 @@ Una tarea se considera **finalizada** únicamente cuando se cumplan **todas** la
 
 | **Componente** | **Tecnología** |
 |----------------|----------------|
-| **Lenguaje principal** | Java 17 / 21 |
+| **Lenguaje** | Java 17 / 21 |
 | **Framework backend** | Spring Framework 6 |
 | **Framework frontend** | Vaadin 24+ |
-| **Gestión de dependencias** | Apache Maven |
-| **Control de versiones** | Git / GitHub |
+| **Gestión de dependencias** | Apache |
+| **Control de versiones** | GitHub |
 | **Entorno de desarrollo** | Visual Studio Code |
-| **Base de datos** | PostgreSQL / H2 (entorno local) |
+| **Base de datos** | MySQL|
 
-
+---
 
 ## 📅 **Resumen del Flujo de Trabajo Scrum**
 
