@@ -68,6 +68,36 @@ Una tarea se considera **finalizada** únicamente cuando se cumplan **todas** la
 
 
 
+---
+
+## **Objetivos del Sistema**
+
+### **Front-Office (de cara al cliente)**
+- Carta digital interactiva.  
+- Toma de pedidos ágil.  
+- Cobro con múltiples métodos.
+
+### **Back-Office (gestión interna)**
+- Gestión de pedidos y estados.  
+- Configuración dinámica de menús.  
+- Análisis de negocio y métricas.
+
+---
+
+## ⚙️ **Stack Tecnológico**
+
+| **Componente** | **Tecnología** |
+|----------------|----------------|
+| **Lenguaje principal** | Java 17 / 21 |
+| **Framework backend** | Spring Framework 6 |
+| **Framework frontend** | Vaadin 24+ |
+| **Gestión de dependencias** | Apache Maven |
+| **Control de versiones** | Git / GitHub |
+| **Entorno de desarrollo** | Visual Studio Code |
+| **Base de datos** | PostgreSQL / H2 (entorno local) |
+
+
+
 ## 📅 **Resumen del Flujo de Trabajo Scrum**
 
 1. **Planificación del Sprint:** Definición de las tareas a desarrollar.  
