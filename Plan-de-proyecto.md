@@ -42,7 +42,7 @@ Cada iteración busca entregar funcionalidades completas, probadas y validadas, 
 - **Casos de uso:** Creately  
 - **Modelo conceptual:** Creately  
 
-> Se utiliza *Creately* como herramienta colaborativa para la creación y mantenimiento de los diagramas UML y conceptuales del sistema.
+> Se utiliza *LucidChart* como herramienta colaborativa para la creación y mantenimiento de los diagramas UML y conceptuales del sistema.
 
 ---
 
