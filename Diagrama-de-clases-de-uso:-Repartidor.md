@@ -69,4 +69,49 @@ El usuario deja campos obligatorios (nombre, apellido o correo) sin rellenar.
 
 ## Flujo Principal
 1. El usuario pulsa el botón **Modificar datos**.
-2. El usuario puede modificar cualquiera de los datos previamente registrados
+2. El usuario puede modificar cualquiera de los datos previamente registrados.
+3. El usuario rellena los campos deseados y confirma la modificación.
+4. El sistema valida que todos los campos obligatorios estén rellenados y realiza la modificación de forma exitosa.
+
+## Flujos Alternativos
+- **1.a)** El usuario pulsa **Volver**, saliendo de la página de modificación.
+- **4.a)** El usuario elimina su nombre, apellido o correo.  
+  El sistema no permite la acción y muestra un mensaje de error.
+
+---
+
+# Caso de Uso: Mostrar Sus Pedidos en Reparto
+
+## Escenarios
+
+### Escenario Principal
+El sistema muestra al repartidor los pedidos que tiene actualmente en reparto.
+
+## Precondiciones
+- El repartidor está registrado en el sistema.
+
+## Postcondiciones
+- Se muestran los pedidos que el repartidor tiene asignados.
+
+## Flujo Principal
+1. El sistema muestra al repartidor los pedidos que tiene en reparto.
+2. El repartidor selecciona un pedido para proceder a su entrega (*include*).
+
+---
+
+# Caso de Uso: Actualizar Pedido a "Entregado"
+
+## Escenarios
+
+### Escenario Principal
+El repartidor selecciona uno de los pedidos en reparto y el sistema lo marca como **Entregado**.
+
+## Precondiciones
+- El repartidor está registrado en el sistema.
+
+## Postcondiciones
+- El estado del pedido se actualiza a **Entregado**.
+
+## Flujo Principal
+1. El repartidor selecciona uno de los pedidos que tiene en reparto.
+2. El sistema actualiza el estado del pedido a **Entregado**.
