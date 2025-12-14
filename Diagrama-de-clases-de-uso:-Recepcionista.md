@@ -194,24 +194,16 @@ El sistema marca una mesa libre como ocupada.
 ### Escenario de Éxito
 La mesa queda registrada con estado **OCUPADA**.
 
----
-
 ## Precondiciones
 - El recepcionista está registrado en el sistema.
 - La mesa se encuentra en estado **LIBRE**.
 
----
-
 ## Postcondiciones
 - La mesa queda marcada como **OCUPADA** en el sistema.
-
----
 
 ## Flujo Principal
 1. El recepcionista selecciona una mesa libre.
 2. El sistema cambia el estado de la mesa a **OCUPADA**.
-
----
 
 ## Flujo Secundario
 - **2.a)** La mesa ya se encuentra en estado **OCUPADA** (no se realiza ningún cambio).
