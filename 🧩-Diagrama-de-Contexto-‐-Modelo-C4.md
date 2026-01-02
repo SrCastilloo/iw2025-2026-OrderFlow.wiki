@@ -9,7 +9,7 @@ Este diagrama permite:
  
 * Visualizar las interacciones principales con el sistema
 
-<img width="1527" height="732" alt="aaasd" src="https://github.com/user-attachments/assets/86f177bf-fc3b-4e75-8912-e2253a758fc8" />
+<img width="1069" height="512" alt="aaasd" src="https://github.com/user-attachments/assets/86f177bf-fc3b-4e75-8912-e2253a758fc8" />
 
 
 
