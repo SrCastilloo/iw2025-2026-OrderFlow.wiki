@@ -9,7 +9,9 @@ Este diagrama permite:
  
 * Visualizar las interacciones principales con el sistema
 
-<img width="1200" height="633" alt="Diagrama de contexto OrderFlow" src="https://github.com/user-attachments/assets/34cf3278-08a0-4053-8652-7b4dd7585247" />
+<img width="1527" height="732" alt="aaasd" src="https://github.com/user-attachments/assets/86f177bf-fc3b-4e75-8912-e2253a758fc8" />
+
+
 
 # **👥 Actores del Sistema**
 
