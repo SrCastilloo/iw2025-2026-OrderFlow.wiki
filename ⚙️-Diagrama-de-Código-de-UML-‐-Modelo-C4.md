@@ -17,7 +17,7 @@ Los diagramas UML se han elaborado siguiendo un **enfoque académico estándar**
 
 ---
 
-# 👤 UML – Usuarios y Sesión
+## 👤 UML – Usuarios y Sesión
 
 Este diagrama representa el componente responsable de la **gestión de usuarios, roles y sesiones** del sistema.
 
