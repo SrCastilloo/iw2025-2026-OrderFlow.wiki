@@ -1,6 +1,4 @@
-# 🧩 Diagrama de Componentes – Modelo C4
-
-## 📌 Introducción
+# 📌 Introducción
 
 Una vez definido el **diagrama de contenedores**, el siguiente nivel del modelo C4 es el **diagrama de componentes**, cuyo objetivo es mostrar la **estructura interna del contenedor Backend** y cómo se organiza la lógica de negocio del sistema.
 
@@ -9,7 +7,7 @@ La aplicación backend sigue una **arquitectura monolítica**, por lo que todos 
 
 ---
 
-## 🧩 Diagrama de Componentes
+# 🧩 Diagrama de Componentes
 
 El siguiente diagrama representa la organización interna del backend del sistema **OrderFlow**, mostrando los principales componentes funcionales y sus relaciones:
 
@@ -19,54 +17,54 @@ El siguiente diagrama representa la organización interna del backend del sistem
 
 ---
 
-## 🧱 Componentes del Backend
+# 🧱 Componentes del Backend
 
-### 👤 Usuarios y Sesión
+## 👤 Usuarios y Sesión
 Gestiona la autenticación, las sesiones de usuario y la administración de datos personales, incluyendo clientes, empleados y dueños.
 
 ---
 
-### 📦 Gestión de Pedidos
+## 📦 Gestión de Pedidos
 Responsable de la creación, seguimiento y actualización del estado de los pedidos realizados en el sistema.
 
 ---
 
-### 🛒 Carrito y Checkout
+## 🛒 Carrito y Checkout
 Gestiona el carrito de compra de los clientes y coordina el proceso de checkout previo a la confirmación del pedido.
 
 ---
 
-### 💳 Pagos
+## 💳 Pagos
 Encargado de procesar los pagos y de la integración con una API de pago externa, encapsulando la comunicación con proveedores de terceros.
 
 ---
 
-### 🍽️ Catálogo
+## 🍽️ Catálogo
 Gestiona el menú del negocio, incluyendo productos, ingredientes y ofertas disponibles para los clientes.
 
 ---
 
-### 🍴 Mesas
+## 🍴 Mesas
 Gestiona la asignación y el estado de las mesas del establecimiento.
 
 ---
 
-### 🏢 Empresa
+## 🏢 Empresa
 Administra la información general del negocio y los datos asociados al dueño de la empresa.
 
 ---
 
-### 📊 Estadísticas
+## 📊 Estadísticas
 Proporciona consultas y configuraciones relacionadas con estadísticas y métricas del negocio.
 
 ---
 
-### 🗄️ Persistencia
+## 🗄️ Persistencia
 Centraliza el acceso a la base de datos, permitiendo el almacenamiento y recuperación de la información del sistema.
 
 ---
 
-## 🔗 Relaciones entre los Componentes
+# 🔗 Relaciones entre los Componentes
 
 Las relaciones entre los componentes del backend son bidireccionales, ya que implican un intercambio de datos o coordinación entre responsabilidades:
 
@@ -97,7 +95,7 @@ Las relaciones entre los componentes del backend son bidireccionales, ya que imp
 
 ---
 
-## 📎 Notas Importantes
+# 📎 Notas Importantes
 
 * Todos los componentes forman parte de una **única aplicación backend monolítica**.
 * La separación en componentes responde a una **organización lógica y funcional**, no a un despliegue independiente.
@@ -106,7 +104,7 @@ Las relaciones entre los componentes del backend son bidireccionales, ya que imp
 
 ---
 
-## 🔜 Siguientes Pasos
+# 🔜 Siguientes Pasos
 
 Este diagrama de componentes sirve como base para niveles más detallados del modelo C4.  
 En caso de ser necesario, el siguiente paso sería la elaboración de **diagramas de clases** para describir la implementación interna de cada componente.
