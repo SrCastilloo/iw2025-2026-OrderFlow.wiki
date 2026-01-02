@@ -154,10 +154,13 @@ Se incluyen:
 
 ---
 
-## 📎 Notas Finales
+## 📎 Conclusión
+Los diagramas UML presentados en esta documentación permiten describir de forma detallada y estructurada la **arquitectura interna del backend** del sistema **OrderFlow**, complementando los niveles de abstracción definidos previamente mediante el modelo C4.
 
-* Todos los diagramas UML están alineados con el **modelo C4** del sistema.
-* El backend se implementa como una **aplicación monolítica**, aunque estructurada internamente por componentes.
-* La documentación UML permite comprender el diseño del sistema sin necesidad de analizar el código fuente.
+A través de la elaboración de **diagramas UML por componente**, se ha logrado representar de manera clara las **entidades principales del dominio**, los **servicios responsables de la lógica de negocio** y la **capa de persistencia**, manteniendo una separación adecuada de responsabilidades y evitando un nivel de detalle excesivo.
 
----
+El uso de un **enfoque académico estándar** ha permitido centrarse en los aspectos más relevantes del diseño, sin entrar en detalles de implementación específicos de tecnologías o frameworks. Esto facilita la comprensión del sistema tanto a nivel técnico como conceptual, y permite que los diagramas sean fácilmente reutilizables y mantenibles.
+
+La organización del backend en componentes como **Usuarios y Sesión**, **Gestión de Pedidos**, **Carrito y Checkout**, **Pagos**, **Catálogo**, **Mesas**, **Empresa**, **Estadísticas** y **Persistencia** refleja una estructura coherente con el dominio del problema y alineada con los requisitos funcionales del sistema. Cada componente encapsula responsabilidades bien definidas, reduciendo el acoplamiento y favoreciendo la escalabilidad del diseño.
+
+En conjunto, los modelos UML proporcionan una visión completa y consistente del sistema, sirviendo como una **herramienta de apoyo para el desarrollo, mantenimiento y comprensión del software**, y constituyendo una base sólida para futuras ampliaciones o refactorizaciones del proyecto.
