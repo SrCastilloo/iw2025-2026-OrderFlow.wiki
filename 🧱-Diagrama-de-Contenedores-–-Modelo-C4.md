@@ -10,8 +10,7 @@ Es importante destacar que, en el modelo C4, un contenedor no hace referencia a 
 
 El siguiente diagrama representa la arquitectura del sistema OrderFlow a nivel de contenedores:
 
-<img width="784" height="642" alt="Captura de pantalla 2026-01-02 110519" src="https://github.com/user-attachments/assets/8d7fb111-6e2b-4da0-a21c-5de2658201ac" />
-
+<img width="847" height="545" alt="Captura de pantalla 2026-01-02 114151" src="https://github.com/user-attachments/assets/d821cbb2-8c07-4c05-8097-9fa105ffc613" />
 
 
 # 📦 Contenedores del Sistema
@@ -24,21 +23,28 @@ Aplicación utilizada por los usuarios del sistema para interactuar con la plata
 
 ### ⚙️ Backend (Aplicación Servidor)
 
-Aplicación del lado del servidor que implementa la lógica de negocio del sistema y expone una API para la comunicación con la aplicación web.
+Aplicación del lado del servidor que implementa la lógica de negocio del sistema y expone una API para la comunicación con la aplicación web. Además, se encarga de comunicarse con la pasarela de pago para el procesamiento de transacciones económicas.
 
 ### 🗄️ Base de Datos
 
 Sistema de almacenamiento encargado de persistir la información del sistema, incluyendo usuarios, pedidos, mesas, empleados y datos del negocio.
 
+### 🏦 Pasarela de Pago (Sistema Externo)
+
+Sistema externo que permite procesar pagos electrónicos de forma segura. El backend se comunica con este sistema para autorizar, validar y confirmar los pagos realizados por los clientes.
+
 # 🔗 Relaciones entre los Contenedores
 
 Las relaciones entre los contenedores del sistema son las siguientes:
 
-Aplicación Web → Backend
+**Aplicación Web → Backend**  
 La aplicación web se comunica con el backend mediante llamadas a la API para enviar acciones de los usuarios y obtener información del sistema.
 
-Backend → Base de Datos
+**Backend → Base de Datos**  
 El backend accede a la base de datos para almacenar y recuperar la información necesaria para el funcionamiento del sistema.
+
+**Backend ↔ Pasarela de Pago**  
+El backend se conecta con la pasarela de pago para gestionar el proceso de pago de los pedidos de forma segura.
 
 # 👥 Relación de los Actores con el Sistema
 
@@ -47,64 +53,47 @@ Por motivos de claridad visual, las relaciones entre los actores y los contenedo
 ## 🧑 Cliente
 
 * Accede al sistema a través de la Aplicación Web
-
 * Crea pedidos de comida
-
 * Consulta el estado de sus pedidos
-
 * Gestiona sus datos personales
+* Realiza pagos de pedidos que son procesados mediante la Pasarela de Pago
 
 ## 👨‍🍳 Cocinero
 
 * Accede al sistema a través de la Aplicación Web
-
 * Actualiza el estado de preparación de los pedidos
-
 * Gestiona sus datos personales
 
 ## 🛵 Repartidor
 
 * Accede al sistema a través de la Aplicación Web
-
 * Se asigna pedidos activos
-
 * Actualiza el estado de entrega
-
 * Gestiona sus datos personales
 
 ## 🧾 Recepcionista
 
 * Accede al sistema a través de la Aplicación Web
-
 * Asigna mesas
-
 * Actualiza el estado de las mesas
-
 * Gestiona pedidos
-
 * Gestiona sus datos personales
 
 ## 👑 Dueño
 
 * Accede al sistema a través de la Aplicación Web
-
 * Gestiona empleados
-
 * Administra los datos de la empresa
-
 * Consulta estadísticas del negocio
-
 * Consulta información de otros dueños y empleados
-
 * Gestiona sus datos personales
 
 # 📎 Notas Importantes
 
-Todos los actores interactúan con el sistema exclusivamente a través de la Aplicación Web.
-
-El Backend no es accedido directamente por los usuarios, ya que su función es centralizar la lógica de negocio.
-
-La Base de Datos solo es accesible por el backend y no interactúa directamente con los usuarios.
+* Todos los actores interactúan con el sistema exclusivamente a través de la Aplicación Web.
+* El Backend no es accedido directamente por los usuarios, ya que su función es centralizar la lógica de negocio.
+* La Base de Datos solo es accesible por el backend y no interactúa directamente con los usuarios.
+* La Pasarela de Pago es un sistema externo que se comunica únicamente con el backend, no con los usuarios finales directamente.
 
 # 🔜 Siguientes Pasos
 
