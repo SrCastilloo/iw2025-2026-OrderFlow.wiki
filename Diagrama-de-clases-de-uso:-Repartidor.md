@@ -1,5 +1,7 @@
 # Caso de Uso: Actualizar Pedido a "En Reparto"
 
+<img width="990" height="483" alt="Captura de pantalla 2025-12-13 174303" src="https://github.com/user-attachments/assets/25b40706-60f3-45e8-b5f2-bbd03c5c0a7b" />
+
 ## Escenarios
 
 ### Escenario Principal
