@@ -27,7 +27,7 @@ Se incluyen:
 * Servicios de autenticación y modificación de datos
 * Repositorios asociados a los usuarios
 
-<img width="1664" height="397" alt="usuarios_sesion" src="https://github.com/user-attachments/assets/8e1e8cc8-adc4-413b-8481-1469327396c2" />
+<img width="1504" height="397" alt="usuarios_sesion" src="https://github.com/user-attachments/assets/8e1e8cc8-adc4-413b-8481-1469327396c2" />
 
 
 ---
