@@ -100,10 +100,6 @@ Por motivos de claridad visual, las relaciones entre los actores y los contenedo
 * La Base de Datos solo es accesible por el backend y no interactúa directamente con los usuarios.
 * La Pasarela de Pago es un sistema externo que se comunica únicamente con el backend, no con los usuarios finales directamente.
 
-# 🔜 Siguientes Pasos
-
-Este diagrama de contenedores sirve como base para la elaboración de niveles más detallLas relaciones entre los contenedores del sistema son las siguientes:
-
 # 🔗 Relaciones entre los Contenedores
 
 Las relaciones entre los contenedores del sistema son bidireccionales, ya que cada interacción implica un intercambio de datos (petición-respuesta o eventos):
@@ -166,8 +162,3 @@ Por motivos de claridad visual, las relaciones entre los actores y los contenedo
 * El Backend no es accedido directamente por los usuarios, ya que su función es centralizar la lógica de negocio.
 * La Base de Datos solo es accesible por el backend y no interactúa directamente con los usuarios.
 * La Pasarela de Pago es un sistema externo que se comunica únicamente con el backend, no con los usuarios finales directamente.
-
-# 🔜 Siguientes Pasos
-
-Este diagrama de contenedores sirve como base para la elaboración de niveles más detallados del modelo C4, en los que se podrá profundizar en los componentes internos del backend y en la organización interna de la aplicación.
-ados del modelo C4, en los que se podrá profundizar en los componentes internos del backend y en la organización interna de la aplicación.
