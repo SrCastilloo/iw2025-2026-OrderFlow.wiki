@@ -1,7 +1,6 @@
 # Caso de Uso: Actualizar Pedido a "Listo para Reparto"
 
-<img width="884" height="484" alt="image" src="https://github.com/user-attachments/assets/371f6c25-d215-4cf2-b428-0641064b9c41" />
-
+<img width="895" height="518" alt="image" src="https://github.com/user-attachments/assets/a97b2e06-9cfe-48bb-aec5-c694e8ac7837" />
 
 ## Escenarios
 
