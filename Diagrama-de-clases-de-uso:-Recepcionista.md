@@ -1,5 +1,8 @@
 # Caso de Uso: Crear Pedido
 
+<img width="937" height="656" alt="image" src="https://github.com/user-attachments/assets/19418ef0-4ab3-48d8-bbb8-ee9531f25f9c" />
+
+
 ## Escenarios
 
 ### Escenario Principal
