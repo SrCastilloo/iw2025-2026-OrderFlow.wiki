@@ -1,5 +1,8 @@
 # Caso de Uso: Crear Producto
 
+<img width="1117" height="724" alt="image" src="https://github.com/user-attachments/assets/cf9f04a1-1cc9-4c95-9aa9-b340f5351fd6" />
+
+
 ## Escenarios
 
 ### Escenario Principal
