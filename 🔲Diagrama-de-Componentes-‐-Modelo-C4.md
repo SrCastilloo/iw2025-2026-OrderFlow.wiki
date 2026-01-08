@@ -104,10 +104,3 @@ Las relaciones entre los componentes del backend son bidireccionales, ya que imp
 * La separación en componentes responde a una **organización lógica y funcional**, no a un despliegue independiente.
 * El componente **Pagos** es el único responsable de la comunicación con la **API de pago externa**.
 * El componente **Persistencia** abstrae el acceso a la base de datos y es utilizado por el resto de componentes del backend.
-
----
-
-# 🔜 Siguientes Pasos
-
-Este diagrama de componentes sirve como base para niveles más detallados del modelo C4.  
-En caso de ser necesario, el siguiente paso sería la elaboración de **diagramas de clases** para describir la implementación interna de cada componente.
