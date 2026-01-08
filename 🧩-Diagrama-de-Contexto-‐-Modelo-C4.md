@@ -69,7 +69,3 @@ El sistema está diseñado para cubrir los siguientes aspectos clave:
 * Gestión de datos del negocio
 * Consulta de estadísticas para la toma de decisiones
 * Integración con una pasarela de pago para la gestión segura de transacciones
-
-# 🔜 Próximos Pasos
-
-A partir de este diagrama de contexto, el proyecto evolucionará hacia los siguientes niveles del modelo C4, donde se describirá con mayor detalle la estructura interna del sistema, incluyendo sus contenedores y componentes principales, así como las relaciones técnicas entre ellos.
