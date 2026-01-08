@@ -84,6 +84,9 @@ Las relaciones entre los componentes del backend son bidireccionales, ya que imp
   El componente de pagos se comunica con una API de pago externa para iniciar, validar y confirmar transacciones.  
   La API externa responde con el resultado del proceso de pago.
 
+* **Catálogo ↔️ Persistencia** 
+  El catálogo de productos consulta y actualiza información de productos.
+ 
 * **Mesas ↔️ Persistencia**  
   El componente de mesas consulta y actualiza el estado y la asignación de mesas.
 
