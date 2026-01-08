@@ -1,5 +1,8 @@
 # Caso de Uso: Crear Carrito
 
+<img width="1117" height="716" alt="image" src="https://github.com/user-attachments/assets/06c6e857-9feb-451c-9e0c-5ec895442118" />
+
+
 ## Escenarios
 
 ### Escenario Principal
@@ -80,7 +83,7 @@ El sistema muestra al usuario los productos disponibles en la tienda.
 
 ## Flujo Principal
 1. El sistema muestra al usuario los productos disponibles en la tienda.
-2. El usuario selecciona un producto de los disponibles y se inicia la creación del pedido (*include*).
+2. El usuario selecciona un producto de los disponibles y se inicia la creación del carrito
 
 ---
 
